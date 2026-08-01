@@ -1,0 +1,24 @@
+{
+  "timestamp": "20260802_044229",
+  "hardware": {
+    "cpu_count": 12,
+    "cpu_freq_mhz": 1300.0,
+    "total_memory_mb": 15902.06,
+    "platform": "win32"
+  },
+  "model_storage": {
+    "stage1_size_kb": 4.67,
+    "stage2_size_kb": 6.24,
+    "total_model_size_kb": 10.91
+  },
+  "inference_performance": {
+    "num_flows": 20,
+    "total_inference_sec": 0.0024,
+    "per_flow_latency_ms": 0.1191,
+    "stage1_avg_latency_ms": 0.0287,
+    "stage2_avg_latency_ms": 0.0499,
+    "peak_cpu_percent": 0.0,
+    "peak_memory_mb": 169.46,
+    "throughput_flows_per_sec": 8396.66
+  }
+}

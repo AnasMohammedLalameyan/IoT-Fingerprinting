@@ -1,0 +1,41 @@
+# Resource-Efficient IoT Fingerprinting System
+# Python Dependencies
+
+# ─── Core data science ───────────────────────────────────────────────────────
+numpy>=1.23.0
+pandas>=1.5.0
+scipy>=1.9.0
+
+# ─── Machine learning ────────────────────────────────────────────────────────
+scikit-learn>=1.1.0
+xgboost>=1.7.0          # Gradient Boosting
+
+# ─── Feature importance / voting (base repo dependency) ──────────────────────
+xverse>=0.1.8           # Information Value / Weight of Evidence
+
+# ─── Packet capture & analysis ───────────────────────────────────────────────
+scapy>=2.5.0
+pyshark>=0.6            # Optional: live capture wrapper for tshark
+
+# ─── Visualization ───────────────────────────────────────────────────────────
+matplotlib>=3.6.0
+seaborn>=0.12.0
+graphviz>=0.20.0
+
+# ─── Persistence layer ───────────────────────────────────────────────────────
+# SQLite is part of Python standard library — no extra package needed
+tinydb>=4.7.0           # Optional lightweight JSON-based alternative
+
+# ─── Resource monitoring ─────────────────────────────────────────────────────
+psutil>=5.9.0           # CPU, memory, process metrics
+
+# ─── Model serialization ─────────────────────────────────────────────────────
+joblib>=1.2.0           # Model serialization (also used by scikit-learn)
+
+# ─── Testing ─────────────────────────────────────────────────────────────────
+pytest>=7.2.0
+pytest-cov>=4.0.0
+
+# ─── Utilities ───────────────────────────────────────────────────────────────
+tqdm>=4.64.0            # Progress bars
+tabulate>=0.9.0         # Pretty-print tables in reports

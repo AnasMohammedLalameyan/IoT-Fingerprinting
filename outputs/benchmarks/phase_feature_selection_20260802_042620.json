@@ -1,0 +1,13 @@
+{
+  "phase_name": "feature_selection",
+  "start_time": "2026-08-02T04:26:15.668810",
+  "end_time": "2026-08-02T04:26:20.696849",
+  "elapsed_seconds": 4.6956,
+  "peak_cpu_percent": 50.0,
+  "peak_memory_mb": 203.29,
+  "process_memory_mb": 222.11,
+  "notes": {
+    "input_features": 3,
+    "selected_features": 2
+  }
+}
