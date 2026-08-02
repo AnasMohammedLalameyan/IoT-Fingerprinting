@@ -96,7 +96,7 @@ Download the datasets and place the pre-extracted CSVs (from IoTDevIDv2's `CSVs.
 ## Installation
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/AnasMohammedLalameyan/IoT-Fingerprinting.git
 cd "IoT Fingerprinting"
 pip install -r requirements.txt
 ```
