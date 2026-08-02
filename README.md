@@ -60,8 +60,8 @@ IoT Fingerprinting/
 ├── 0005_device_profiling/       # Phase 5: Registry & alert engine
 ├── 0006_edge_deployment/        # Phase 6: Edge runtime & benchmarking
 ├── data/
-│   ├── aalto/                   # Place Aalto dataset CSVs here
-│   └── unsw/                    # Place UNSW dataset CSVs here
+│   ├── aalto/                   # Aalto dataset CSVs
+│   └── unsw/                    # UNSW dataset CSVs
 ├── models/                      # Serialized trained models (auto-created)
 ├── outputs/                     # Evaluation results, plots, benchmarks
 └── tests/                       # Unit tests
